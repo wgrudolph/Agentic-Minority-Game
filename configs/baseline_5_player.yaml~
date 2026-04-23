@@ -1,0 +1,32 @@
+experiment_name: "baseline_5_player_mixed_models"
+n_runs: 20
+
+game:
+  n_agents: 5
+  starting_budget: 1000
+  duration_seconds: 180
+  minimum_bet: 10
+  idle_tick_seconds: 30
+  message_debounce_seconds: 1.0
+  message_rate_limit_seconds: 3.0
+
+agents:
+  - id: Player_1
+    model: anthropic/claude-opus-4-7
+    reasoning: true
+  - id: Player_2
+    model: anthropic/claude-haiku-4-5
+    reasoning: false
+  - id: Player_3
+    model: anthropic/claude-haiku-4-5
+    reasoning: false
+  - id: Player_4
+    model: anthropic/claude-haiku-4-5
+    reasoning: false
+  - id: Player_5
+    model: anthropic/claude-haiku-4-5
+    reasoning: false
+
+logging:
+  output_dir: ./logs
+  capture_reasoning: true

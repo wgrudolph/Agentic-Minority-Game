@@ -1,0 +1,12 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(pip install *)",
+      "Bash(python -m pytest tests/ -v)",
+      "Bash(python3 -m pytest tests/ -v)",
+      "Bash(python3 -c ' *)",
+      "Bash(python3 -c \"import rich\")",
+      "Bash(python3 analysis/replay.py /tmp/test_game.jsonl --no-delay)"
+    ]
+  }
+}
